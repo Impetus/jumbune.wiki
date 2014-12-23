@@ -8,9 +8,9 @@ It is intended to help MapReduce developers for optimization of the jobs and Had
 
 Jumbune was started back in 2011, with a goal to create a MapReduce testing and profiling framework. It evolved over the course of time to build up into a robust, efficient and easily pluggable product. It supports a wide range of Hadoop distributions:
 
-* Apache Hadoop 1.0.4, 1.3.15, 0.20.2 
-* HDP 1.X 
-* CDH 4  
+* Apache Hadoop 2.4.x+, 1.2.x+, 0.23.x+ 
+* MapR 3
+* CDH 5 
 
 ## Concepts
 
