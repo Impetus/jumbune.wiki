@@ -1,5 +1,5 @@
 # Welcome to Jumbune!
-![Jumbune](http://i.imgur.com/jq1CvjS.png"Jumbune")
+![Jumbune](http://jumbune.org/assets/images/logo_text1.png)
 
 Jumbune is an open-source product built for analyzing Hadoop cluster and MapReduce jobs. 
 It provides an insight into the cluster at node system-level about its health, network traffic and various system and JMX statistics. It also delves into the MapReduce job execution examining aspects like resource consumption, performance and correctness of the job output results. 
